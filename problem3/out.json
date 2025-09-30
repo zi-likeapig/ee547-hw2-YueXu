@@ -1,0 +1,75 @@
+{
+  "account_info": {
+    "account_id": "907899410944",
+    "user_arn": "arn:aws:iam::907899410944:user/ee547-student",
+    "region": "us-east-1",
+    "scan_timestamp": "2025-09-30 05:34:38 UTC"
+  },
+  "resources": {
+    "iam_users": [
+      {
+        "username": "ee547-student",
+        "user_id": "AIDA5GYYFTIAJQXO5BH5A",
+        "arn": "arn:aws:iam::907899410944:user/ee547-student",
+        "create_date": "2025-09-30T02:37:39Z",
+        "last_activity": null,
+        "attached_policies": [
+          {
+            "policy_name": "AdministratorAccess",
+            "policy_arn": "arn:aws:iam::aws:policy/AdministratorAccess"
+          },
+          {
+            "policy_name": "IAMUserChangePassword",
+            "policy_arn": "arn:aws:iam::aws:policy/IAMUserChangePassword"
+          },
+          {
+            "policy_name": "AdministratorAccess-AWSElasticBeanstalk",
+            "policy_arn": "arn:aws:iam::aws:policy/AdministratorAccess-AWSElasticBeanstalk"
+          },
+          {
+            "policy_name": "AWSManagementConsoleAdministratorAccess",
+            "policy_arn": "arn:aws:iam::aws:policy/job-function/AWSManagementConsoleAdministratorAccess"
+          },
+          {
+            "policy_name": "AdministratorAccess-Amplify",
+            "policy_arn": "arn:aws:iam::aws:policy/AdministratorAccess-Amplify"
+          },
+          {
+            "policy_name": "AWSAuditManagerAdministratorAccess",
+            "policy_arn": "arn:aws:iam::aws:policy/AWSAuditManagerAdministratorAccess"
+          }
+        ]
+      }
+    ],
+    "ec2_instances": [],
+    "s3_buckets": [],
+    "security_groups": [
+      {
+        "group_id": "sg-06f14d7cf1fea5972",
+        "group_name": "default",
+        "description": "default VPC security group",
+        "vpc_id": "vpc-081f35fe34b836cfa",
+        "inbound_rules": [
+          {
+            "protocol": "all",
+            "port_range": "all",
+            "source": "sg-06f14d7cf1fea5972"
+          }
+        ],
+        "outbound_rules": [
+          {
+            "protocol": "all",
+            "port_range": "all",
+            "destination": "0.0.0.0/0"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "total_users": 1,
+    "running_instances": 0,
+    "total_buckets": 0,
+    "security_groups": 1
+  }
+}
